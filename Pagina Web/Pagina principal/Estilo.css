@@ -1,0 +1,599 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+.menu{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 18px;
+    transition: all 0.4s ease-in-out;
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    font-family: 'inter', sans-serif;
+    font-weight: bold;
+    background: rgba(0, 0, 0, 0.829);
+    border-radius: 15px;
+    width: 80%;
+    max-width: 1000px; /* Máximo ancho del cuadro */
+    margin: 20px auto;
+    padding: 15px; /* Espaciado interno */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.589);
+    text-align: center;
+}
+.menu li a{
+    display: inline-block;
+    transition: all 0.3s ease-in-out;
+}
+.menu li a:hover{
+color: rgb(0, 132, 255);
+opacity: 0.8;
+}
+.menu li{
+    margin-right: 50px
+}
+nav{
+    text-decoration: none;
+}
+a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+.logo{
+    font-weight: bold;
+    font-size: 40px;
+    font-family:'lobster', sans-serif;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+    text-shadow: 
+    -2px -2px 0 white,  
+    2px -2px 0 white,
+    -2px  2px 0 white,
+    2px  2px 0 white;
+}
+.Diseño_Menu{
+    background: transparent;
+    width: 100%;
+    height: 0%;
+}
+h1{
+    padding-top: 180px;
+    font-family:'lobster', sans-serif;
+    text-align: center;
+}
+.vanity{ /*margenes de las palabras */
+    display: block;
+    font-size: 2.5em;
+    font-weight: bold;
+    text-shadow: 
+    -3px -3px 0 white,  
+    3px -3px 0 white,
+    -3px  3px 0 white,
+    3px  3px 0 white;
+}
+.subtitulo{
+    font-size: 1.5em;
+    font-weight: bold;
+}
+header {
+    position: relative;
+    z-index: 10;
+}
+.Degradado{
+    position: relative;
+    min-height: 50vh;
+    width: 100%;
+}
+.Degradado::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(rgba(237, 224, 212), rgb(255, 255, 255));
+    z-index: -1; /* Esto sitúa solo el fondo detrás del contenido */
+    pointer-events: none;
+}
+.Marca {
+    background-image: url('Imagenes/Estadisticas.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    height: 800px; /* Igual que la sección 1 */
+    padding: 150px 50px; /* Igual que la sección 1 */
+}
+
+.Marca::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+    z-index: 1;
+}
+
+.Marca .Seccion_2_Marca,
+.Marca .Seccion_2_P {
+    position: relative;
+    z-index: 2;
+    color: white;
+}
+
+.Seccion_2_Marca {
+    color: rgb(255, 255, 255);
+    font-family: 'inter', sans-serif;
+    margin-top: 60px; /* Ajusta según sea necesario */
+    margin-bottom: 50px; /* Ajusta según sea necesario */
+    font-size: 2.5rem;
+}
+
+.Seccion_2_P {
+    color: rgb(255, 255, 255);
+    font-family: 'inter', sans-serif;
+    font-size: 1.2rem;
+    margin-bottom: 150px; /* Ajusta según sea necesario */
+    margin-top: 50px; /* Ajusta según sea necesario */
+}
+/* Sección principal */
+/*.first-section {
+    padding: 40px 0;
+    width: 100%;
+    box-sizing: border-box;
+}   */
+/*Contenedor*/
+.card-wrapper {
+    position: relative; 
+    width: 300px; 
+    min-height: 420px; 
+    margin-top: 180px; 
+    margin-left: auto; 
+    margin-right: 20px;   
+    margin-bottom: 20px;
+}
+
+/* 2) Ajustes de la tarjeta para posicionarla dentro del contenedor */
+.profile-card {
+    position: absolute;
+    top: 0;          
+    right: 0;        
+    width: 110%;  
+    height: 400px;   
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.582);
+    overflow: hidden;
+    font-family: 'inter', sans-serif;
+    transition: all 0.3s ease, transform 0.3s ease;
+    overflow-y: auto;
+    max-height: 500px; /* Ajusta este valor */
+}
+
+.bio {
+    margin-bottom: 50px; /* Agrega margen inferior */
+}
+
+/* Resto de estilos de la tarjeta (sin cambios) */
+.Carta_Superior {
+    background: linear-gradient(135deg, #000000, #00fff285);
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu-icon, .chat-icon {
+    color: #fff;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.profile-image {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin: -60px auto 20px;
+    overflow: hidden;
+    border: 5px solid #fff;
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-details{
+    text-align: center;
+    padding: 0 20px 20px;
+}
+
+.social-icon {
+    color: #333;
+    font-size: 20px;
+    margin: 0 10px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s ease-in-out;
+}
+
+.social-icon:hover {
+    transform: rotate(360deg) scale(1.1);
+}
+
+.facebook:hover {
+    color: #1877f2; /* Color de Facebook */
+}
+
+.X:hover {
+    color: #1da1f2; /* Color de Twitter */
+}
+
+.instagram:hover {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    -webkit-background-clip: text;
+    background-clip: text; /* Agrega la propiedad estándar */
+    -webkit-text-fill-color: transparent;
+    transform: rotate(360deg) scale(1.1);
+}
+
+.tiktok:hover {
+    color: #00f2ea; /* Color de TikTok */
+}
+
+.youtube:hover {
+    color: #ff0000; /* Color de YouTube */
+}
+
+.profile-stats {
+    display: flex;
+    border-top: 1px solid #eee;
+}
+
+.stat {
+    flex: 1;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* Estados al minimizar la tarjeta */
+.profile-card.minimized {
+    top: auto;
+    bottom: 0;
+    height: 80px;
+    overflow: hidden;
+    transform: scale(0.95); /* Reduce ligeramente la escala */
+}
+
+.profile-card.minimized .profile-image,
+.profile-card.minimized .profile-details,
+.profile-card.minimized .profile-stats {
+    display: none;
+    opacity: 0; /* Desaparece gradualmente */
+    transition: opacity 0.3s ease; /* Transición para la opacidad */
+}
+
+.profile-card.minimized .social-icons {
+    opacity: 0;
+}
+
+.profile-card.minimized .Carta_Superior {
+    border-radius: 10px 10px 0 0;
+}
+.profile-card.minimized .profile-image {
+    margin: 10px auto;
+}
+
+#bio {
+    display: none;
+    max-height: 150px; /* Ajusta la altura máxima según necesites */
+    margin-bottom: 30px;
+}
+
+#bio.active {
+    display: block;
+}
+
+#toggleBio {
+    position: relative;
+    overflow: hidden;
+    display: inline-block;
+    font-size: 14px;
+    color: #94f0fc;
+    background-color: #000000;
+    padding: 10px 20px;
+    border-radius: 5px;
+    box-shadow: none;
+    transition: all 0.3s ease-in-out;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+#toggleBio:hover {
+    box-shadow: 0 4px 10px rgba(0, 217, 255, 0.733); /* Ligero brillo */
+    color: rgb(255, 255, 255);
+}
+
+#toggleBio .filled {
+    position: absolute;
+    top: auto;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    background-color: #007bff;
+    transition: all 0.3s ease-in-out;
+}
+
+#toggleBio:hover .filled {
+    height: 100%;
+}
+
+#toggleBio::before { /* Brillo al pasar el ratón */
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+    transition: all 0.6s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+#toggleBio:hover::before {
+    left: 100%;
+}
+
+/* social-buttons.css */
+
+.social-buttons-container {
+    position: fixed;
+    top: 50%; /* Centra verticalmente */
+    left: 20px; /* Ajusta la distancia desde la izquierda */
+    transform: translateY(-50%); /* Ajusta el centrado vertical */
+    z-index: 1000; /* Asegura que esté por encima de otros elementos */
+}
+
+.social-buttons {
+    display: flex;
+    flex-direction: column; /* Alinea los botones verticalmente */
+    align-items: center; /* Centra los botones horizontalmente */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.social-buttons .icon-content {
+    margin: 10px 0; /* Ajusta el margen entre los botones */
+    position: relative;
+    padding: 0;
+}
+
+.social-buttons .icon-content .tooltip {
+    position: absolute;
+    top: 100%;
+    right: 110%;
+    transform: translateY(200%);
+    color: #fff;
+    padding: 6px 10px;
+    border-radius: 5px;
+    opacity: 0;
+    visibility: hidden;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.social-buttons .icon-content:hover .tooltip {
+    opacity: 1;
+    visibility: visible;
+    top: -50px;
+}
+
+.social-buttons .icon-content a {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    color: #4d4d4d;
+    background-color: #fff;
+    transition: all 0.3s ease-in-out;
+}
+
+.social-buttons .icon-content a:hover {
+    box-shadow: 3px 2px 45px 0px rgba(0, 0, 0, 0.12);
+}
+
+.social-buttons .icon-content a i {
+    position: relative;
+    z-index: 1;
+    font-size: 30px;
+}
+
+.social-buttons .icon-content a:hover {
+    color: white;
+}
+
+.social-buttons .icon-content a .filled {
+    position: absolute;
+    top: auto;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    background-color: #000;
+    transition: all 0.3s ease-in-out;
+    border-radius: 50%;
+}
+
+.social-buttons .icon-content a:hover .filled {
+    height: 100%;
+}
+
+.social-buttons .icon-content a[data-social="youtube"] .filled,
+.social-buttons .icon-content a[data-social="youtube"] ~ .tooltip {
+    background-color: #ff0000;
+}
+
+.social-buttons .icon-content a[data-social="instagram"] .filled,
+.social-buttons .icon-content a[data-social="instagram"] ~ .tooltip {
+    background: linear-gradient(45deg, #405de6, #5b51db, #b33ab4, #c135b4, #e1306c, #fd1f1f);
+}
+
+.social-buttons .icon-content a[data-social="gmail"] .filled,
+.social-buttons .icon-content a[data-social="gmail"] ~ .tooltip {
+    background-color: #D44638;
+}
+
+.social-buttons .icon-content a[data-social="tiktok"] .filled,
+.social-buttons .icon-content a[data-social="tiktok"] ~ .tooltip {
+    background-color: #000000;
+}
+/* Importar fuentes de Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lobster&display=swap');
+
+.Estadisticas {
+    background-color: #f4f4f4; /* Fondo gris claro */
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.Estadisticas h2 {
+    font-family: 'Lobster', cursive; /* Fuente para el título */
+    font-size: 3rem;
+    color: #333;
+    margin-bottom: 50px;
+}
+
+.estadisticas-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.estadistica {
+    background-color: #fff;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    width: 250px;
+    margin: 20px;
+    transition: transform 0.3s ease;
+}
+
+.estadistica:hover {
+    transform: translateY(-5px); /* Pequeño efecto de elevación al pasar el ratón */
+}
+
+.estadistica i {
+    font-size: 4rem;
+    color: #007bff; /* Color de los iconos */
+    margin-bottom: 25px;
+}
+
+.estadistica h3 {
+    font-family: 'Inter', sans-serif; /* Fuente para los números */
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.estadistica p {
+    font-family: 'Inter', sans-serif; /* Fuente para las descripciones */
+    font-size: 1.2rem;
+    color: #666;
+}
+
+/* Estilos responsivos */
+@media (max-width: 768px) {
+    .estadistica {
+        width: 100%; /* Las estadísticas ocupan todo el ancho en pantallas pequeñas */
+        margin: 20px 0;
+    }
+}
+.x-icon {
+    width: 3rem; /* Ajusta el tamaño del icono */
+    height: auto;
+    margin-bottom: 25px;
+}
+
+.Pie_Pagina {
+    background-color: #f8f8f8; /* Fondo gris claro */
+    padding: 60px 20px;
+    text-align: center;
+    border-top: 1px solid #e0e0e0; /* Línea divisoria sutil */
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-logo h2 {
+    font-family: 'Lobster', cursive; /* Fuente distintiva para el logo */
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.footer-description p {
+    font-family: 'Inter', sans-serif; /* Fuente minimalista para la descripción */
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.footer-social {
+    margin-bottom: 30px;
+}
+
+.social-icon {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #fff;
+    color: #333;
+    margin: 0 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icon:hover {
+    background-color: #e0e0e0;
+    transform: translateY(-3px);
+}
+
+.social-icon i {
+    font-size: 1.3rem;
+}
+
+.footer-copyright p {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    color: #999;
+}
